@@ -1,10 +1,12 @@
 ### About Me
 
+I study how data and environments shape model capabilities, generalization, and safety.
+
 I'm a researcher on Scale AI's Applied AI team, where I build agentic safety and human-in-the-loop benchmarks, very long-horizon agent tasks in real company environments, and agent training data. Before that, I proposed, started and led the post-training group at Figma, and worked on Birdbrain, Duolingo's learner knowledge-tracing model.
 
 I did my PhD in Natural Language Processing at the University of Washington, where I was fortunate to be a member of [Noah Smith's Ark](https://noahs-ark.github.io/) ([dissertation](dissertation_kelvin.pdf)). Before that, I was an undergraduate at Cornell University.
 
-[CV](cv.pdf) · [Google Scholar](https://scholar.google.com/citations?user=M0RsNMUAAAAJ) · kelvinyhluu [at] gmail [dot] com
+[CV](cv.pdf) · [Google Scholar](https://scholar.google.com/citations?user=M0RsNMUAAAAJ) · [Semantic Scholar](https://www.semanticscholar.org/author/Kelvin-Luu/19736052) · kelvinyhluu [at] gmail [dot] com
 
 ### Publications ###
 
